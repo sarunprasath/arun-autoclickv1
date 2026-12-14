@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arun AutoClick</string>
+    <string name="app_subtitle">Automated single-tap utility for Android tablets</string>
+
+    <!-- Accessibility Service -->
+    <string name="accessibility_service_label">Arun AutoClick Service</string>
+    <string name="accessibility_service_description">Performs a single simulated tap at your chosen reticle coordinates on a timer. Does not read, log, or transmit any screen content.</string>
+
+    <!-- Section headers -->
+    <string name="section_permissions_title">1. Required Permissions</string>
+    <string name="section_permissions_subtitle">Grant both permissions below before launching the floating target overlay.</string>
+    <string name="section_config_title">2. Click Configuration</string>
+    <string name="section_config_subtitle">Choose how often to dispatch a single tap at the reticle center.</string>
+
+    <!-- Permissions -->
+    <string name="perm_overlay_title">Display Over Other Apps</string>
+    <string name="perm_overlay_desc">Renders the draggable target reticle and floating control bar on top of other apps.</string>
+    <string name="perm_accessibility_title">Accessibility Service</string>
+    <string name="perm_accessibility_desc">Injects simulated single taps at your target coordinate (no screen content reading).</string>
+    <string name="perm_notifications_title">Notifications (Android 13+)</string>
+    <string name="perm_notifications_desc">Displays active timer status and an emergency Stop action in the notification shade.</string>
+    <string name="btn_grant">Open Settings</string>
+    <string name="btn_allow">Allow</string>
+    <string name="status_granted">Granted</string>
+    <string name="status_required">Required</string>
+    <string name="status_recommended">Recommended</string>
+
+    <!-- Interval Configuration -->
+    <string name="interval_label">Tap interval (minutes)</string>
+    <string name="interval_helper">Enter a whole number between 1 and 1440 minutes (24 hours).</string>
+    <string name="error_interval_empty">Enter a click interval in minutes.</string>
+    <string name="error_interval_invalid">Enter a valid whole number.</string>
+    <string name="error_interval_too_small">Interval must be at least 1 minute.</string>
+    <string name="error_interval_too_large">Interval cannot exceed 1440 minutes (24 hours).</string>
+
+    <!-- Presets -->
+    <string name="preset_1m">1m</string>
+    <string name="preset_2m">2m</string>
+    <string name="preset_5m">5m</string>
+    <string name="preset_10m">10m</string>
+    <string name="preset_30m">30m</string>
+    <string name="preset_60m">60m</string>
+
+    <!-- Options -->
+    <string name="option_fire_immediately_title">Fire first click immediately</string>
+    <string name="option_fire_immediately_desc">Tap immediately when Start is pressed, then repeat every N minutes.</string>
+    <string name="option_keep_awake_title">Keep screen awake while running</string>
+    <string name="option_keep_awake_desc">Prevents the tablet display from sleeping during unattended sessions.</string>
+    <string name="option_volume_stop_title">Volume button emergency stop</string>
+    <string name="option_volume_stop_desc">Press either hardware volume key while running to halt immediately.</string>
+
+    <!-- Saved Target Info -->
+    <string name="saved_target_format">Saved target (%1$s): (%2$d, %3$d)</string>
+    <string name="saved_target_default">Saved target (%1$s): Screen center (drag reticle to adjust)</string>
+    <string name="orientation_portrait">Portrait</string>
+    <string name="orientation_landscape">Landscape</string>
+
+    <!-- Primary CTA -->
+    <string name="btn_launch_overlay">Launch Overlay</string>
+    <string name="btn_stop_overlay">Close Active Overlay</string>
+    <string name="overlay_running_banner">Overlay is currently active. Use the floating control bar or notification to control it.</string>
+    <string name="hint_grant_permissions">Grant Display Over Other Apps and Accessibility Service to enable Launch Overlay.</string>
+
+    <!-- Floating Control Widget -->
+    <string name="cd_drag_handle">Drag control bar</string>
+    <string name="cd_start_clicking">Start auto-clicking</string>
+    <string name="cd_stop_clicking">Stop auto-clicking</string>
+    <string name="cd_close_overlay">Close overlay</string>
+    <string name="cd_target_reticle">Target tap reticle. Drag to position.</string>
+    <string name="floating_status_ready">Ready (%1$dm)</string>
+    <string name="floating_status_running">Running</string>
+    <string name="floating_status_paused">Paused</string>
+
+    <!-- Notification & Service Messages -->
+    <string name="notif_channel_name">Arun AutoClick Status</string>
+    <string name="notif_channel_desc">Shows running status and emergency Stop controls for Arun AutoClick.</string>
+    <string name="notif_alert_channel_name">Arun AutoClick Alerts</string>
+    <string name="notif_alert_channel_desc">Alerts when auto-clicking pauses or stops due to system events.</string>
+    <string name="notif_title_ready">Arun AutoClick Ready</string>
+    <string name="notif_title_running">Arun AutoClick Running</string>
+    <string name="notif_title_paused">Arun AutoClick Paused</string>
+    <string name="notif_text_ready">Drag the target reticle and tap Start (%1$d min interval).</string>
+    <string name="notif_text_running">Next tap in %1$s • Every %2$d min at (%3$d, %4$d)</string>
+    <string name="notif_text_paused_rotation">Paused after screen rotation. Verify target position before resuming.</string>
+    <string name="notif_text_paused_screen_off">Paused because the screen turned off.</string>
+    <string name="notif_text_paused_volume">Stopped via hardware volume key failsafe.</string>
+    <string name="notif_action_stop">Stop Clicking</string>
+    <string name="notif_action_close">Close Overlay</string>
+    <string name="notif_accessibility_lost_title">Accessibility Service Disconnected</string>
+    <string name="notif_accessibility_lost_text">Arun AutoClick overlay was dismissed because Accessibility permission was revoked or stopped by the system.</string>
+
+    <!-- Toasts -->
+    <string name="toast_paused_rotation">Screen rotated — auto-clicking paused. Verify target position.</string>
+    <string name="toast_paused_volume">Emergency stop triggered by Volume key.</string>
+    <string name="toast_accessibility_missing">Accessibility Service is not active. Please re-enable it in Settings.</string>
+    <string name="toast_overlay_permission_missing">Display Over Other Apps permission is required.</string>
+</resources>

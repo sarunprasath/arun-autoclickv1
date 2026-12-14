@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1565C0</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#D6E3FF</color>
+    <color name="on_primary_container">#001B3E</color>
+
+    <color name="secondary">#00695C</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="secondary_container">#B2DFDB</color>
+    <color name="on_secondary_container">#00201C</color>
+
+    <color name="surface_bg">#F5F7FA</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#4B5563</color>
+    <color name="divider">#E5E7EB</color>
+
+    <color name="status_granted_bg">#E6F4EA</color>
+    <color name="status_granted_text">#137333</color>
+    <color name="status_missing_bg">#FCE8E6</color>
+    <color name="status_missing_text">#C5221F</color>
+    <color name="status_optional_bg">#FEF7E0</color>
+    <color name="status_optional_text">#B06000</color>
+
+    <!-- Floating control bar -->
+    <color name="floating_bar_bg">#EB1E293B</color>
+    <color name="floating_bar_stroke">#475569</color>
+    <color name="floating_play">#22C55E</color>
+    <color name="floating_stop">#EF4444</color>
+    <color name="floating_close">#94A3B8</color>
+    <color name="floating_text">#F8FAFC</color>
+    <color name="floating_subtext">#CBD5E1</color>
+
+    <!-- Reticle colors -->
+    <color name="reticle_positioning">#2563EB</color>
+    <color name="reticle_running">#16A34A</color>
+    <color name="reticle_pulse">#FACC15</color>
+</resources>
